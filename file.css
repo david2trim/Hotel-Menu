@@ -1,0 +1,11 @@
+body{
+    background-color: rgb(240, 250, 247);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+    list-style-position: outside;
+}
+h1{color: blue;
+    border: fuchsia;
+    height: 500;
+}
+ 
